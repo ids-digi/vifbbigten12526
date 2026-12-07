@@ -174,7 +174,7 @@ h2 {
 
 @media screen and (max-width: 768px) {
   .imagegrid figure {
-    grid-column: 1/31;
+    grid-column: 1/13;
     margin-bottom: var(--md);
   }
 
