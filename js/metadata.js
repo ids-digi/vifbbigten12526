@@ -1,5 +1,5 @@
 const data = {
-    "url": "indiana-football-big-ten-championship-photos",
+    "url": "photos-indiana-football-big-ten-championship",
     "headline": "PHOTOS: Indiana football win the Big Ten Championship",
     "slug": "Big Ten Championship Photos",
     "title": "Big Ten Championship Photos",
@@ -10,7 +10,7 @@ const data = {
                 "name": "Trinity Mackenzie",
                 "email": "trinmack@iu.edu",
                 "pfp": "https://s3.amazonaws.com/snwceomedia/ids/f89a850a-e5a1-4322-bdff-6902ea751313.original.jpg",
-                "bio": "Trinity Mackenzie is a visuals editor on the IDS and has been on staff since 2024."
+                "bio": "Trinity Mackenzie is a visuals editor at the IDS and has been on staff since 2024."
             },
             {
                 "name": "Katie Newett",
