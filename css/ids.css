@@ -232,7 +232,7 @@ header {
 }
 
 .headline-container {
-    top: 45%;
+    bottom: 15%;
     position: absolute;
 }
 

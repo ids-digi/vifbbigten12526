@@ -1,8 +1,9 @@
 const data = {
     "url": "indiana-football-big-ten-championship-photos",
-    "slug": "Pridefest Returns",
-    "title": "Pridefest Photos",
-    "pub_date": "December 6, 2026",
+    "headline": "PHOTOS: Indiana football win the Big Ten Championship",
+    "slug": "Big Ten Championship Photos",
+    "title": "Big Ten Championship Photos",
+    "pub_date": "December 7, 2026",
     "bylines": {
         "Photos by": [
             {
