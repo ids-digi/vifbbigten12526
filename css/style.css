@@ -84,7 +84,7 @@ h2 {
   grid-area: 4/7/5/13;
 }
 
-.grid-image-3 {
+.grid-image-7 {
   grid-area: 5/1/5/5;
 }
 
@@ -100,7 +100,7 @@ h2 {
   grid-area: 6/2/6/12;
 }
 
-.grid-image-7 {
+.grid-image-3 {
   grid-area: 8/1/10/7;
 }
 
@@ -145,7 +145,7 @@ h2 {
 }
 
 .grid-image-24 {
-  grid-area: 13/7/13/13;
+  grid-area: 13/5/13/13;
 }
 
 .grid-image-27 {

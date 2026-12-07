@@ -1,32 +1,30 @@
 const data = {
-    "url": "your-url-here",
+    "url": "indiana-football-big-ten-championship-photos",
     "slug": "Pridefest Returns",
     "title": "Pridefest Photos",
-    "pub_date": "July 31, 2022",
+    "pub_date": "December 6, 2026",
     "bylines": {
         "Photos by": [
             {
-                "name": "Ethan Moore",
-                "email": "ethmoore@iu.edu",
-                "twitter": "catcharron",
-                "pfp": "https://pbs.twimg.com/profile_images/1553236976928710656/_Y1q2klo_400x400.jpg",
-                "bio": "Ethan has worked at the IDS since 2019 as a reporter and designer."
+                "name": "Trinity Mackenzie",
+                "email": "trinmack@iu.edu",
+                "pfp": "https://s3.amazonaws.com/snwceomedia/ids/f89a850a-e5a1-4322-bdff-6902ea751313.original.jpg",
+                "bio": "Trinity Mackenzie is a visuals editor on the IDS and has been on staff since 2024."
             },
             {
-                "name": "Ashlyn Johnson",
-                "email": "catchar@iu.edu",
-                "twitter": "catcharron",
-                "pfp": "https://pbs.twimg.com/profile_images/1499562155896619014/CUD2EvuV_400x400.jpg",
-                "bio": "Ashlyn has worked at the IDS since 2019 as a reporter and designer."
-            },
-            {
-                "name": "Alex Paul",
-                "email": "catchar@iu.edu",
-                "twitter": "catcharron",
-                "pfp": "https://pbs.twimg.com/profile_images/1499562155896619014/CUD2EvuV_400x400.jpg",
-                "bio": "Alex has worked at the IDS since 2019 as a reporter and designer."
+                "name": "Katie Newett",
+                "email": "knewett@iu.edu",
+                "twitter": "",
+                "pfp": "https://s3.amazonaws.com/snwceomedia/ids/cbea8fb1-46e3-4a94-a60b-0c64612701c2.original.jpg",
+                "bio": "Katie has been a photographer at the IDS since 2026 "
             }
-        ]
+        ],
+        "Design and development by": {
+            "name": "Lillie Donato",
+            "email": "mdonato@iu.edu",
+            "pfp": "https://s3.amazonaws.com/snwceomedia/ids/892b8a83-4320-4435-804c-6eff0e6903eb.original.jpg",
+            "bio": "Lillie has worked at the IDS since 2026 and currently serves as the managing editor of digital."
+        }
     }
 }
 
